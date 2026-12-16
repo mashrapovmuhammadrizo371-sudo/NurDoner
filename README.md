@@ -29,3 +29,6 @@ NEXBOT is a Telegram bot-maker MVP. A user submits a Telegram BotFather token, s
 - Balance top-ups are manual requests, not automatic payments. No payment provider is connected.
 - Each user must own or be authorized to administer the bot whose token they submit.
 - Run a proper security review and add persistent encrypted storage before using this with real customers or money.
+
+
+Cloudflare Pages project: `cefr-auto-ai` (feature branch preview).
