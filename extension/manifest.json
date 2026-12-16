@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "CEFR AUTO AI — Study Helper",
+  "version": "0.1.0",
+  "description": "AdamsEnglish mashqlarini o‘rganish uchun sahifa matnini CEFR AUTO AI ga yuboradi.",
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://homework-hub-orcin.vercel.app/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://homework-hub-orcin.vercel.app/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}
