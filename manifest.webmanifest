@@ -1,0 +1,10 @@
+{
+  "name": "CEFR AUTO AI",
+  "short_name": "CEFR AI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7f1",
+  "theme_color": "#103a31",
+  "description": "Ingliz tili mashqlarini tushunish yordamchisi",
+  "icons": []
+}
