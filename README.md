@@ -32,3 +32,5 @@ NEXBOT is a Telegram bot-maker MVP. A user submits a Telegram BotFather token, s
 
 
 Cloudflare Pages project: `cefr-auto-ai` (feature branch preview).
+
+Cloudflare Pages production deploys are enabled for this feature branch.
